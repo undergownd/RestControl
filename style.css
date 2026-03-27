@@ -1,0 +1,761 @@
+/* RESET */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #F5F3EF;
+}
+
+/* CORES */
+:root{
+    --verde: #2E4E3F;
+    --bege: #D7CCC8;
+    --branco: #FFFFFF;
+}
+
+/* HEADER */
+header{
+    width: 100%;
+    background-color: var(--verde);
+    display: flex;
+    justify-content: flex-start;
+    padding: 25px;
+}
+
+.logo img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50px;
+}
+
+/* MAIN */
+main {
+    flex: 1;
+}
+
+/* FOOTER */
+footer { 
+    width: 100%;
+    background-color: var(--verde);
+    color: white; 
+    text-align: center; 
+    padding: 15px;
+}
+
+.footer_index {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;            
+}
+
+.footer-item img {
+    width: 20px;
+    height: 20px;
+}
+
+/* CARDS HOME */
+.cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 100px auto 40px;
+}
+
+.card {
+    width: 350px;
+    height: 350px;
+    background: white;
+    border-radius: 20px;
+    border: var(--bege) solid 2px;
+    box-shadow: rgba(0,0,0,0.15) 0px 5px 10px;
+}
+
+.card a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-decoration: none;
+    color: black;
+}
+
+.card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.card a:hover {
+    color: var(--verde);
+}
+
+/* HEADER CARDÁPIO */
+.header_cardapio {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    box-shadow: rgba(0,0,0,0.2) 0px 3px 8px;
+}
+
+.header_cardapio img {
+    width: 30px;
+}
+
+/* CARDS CARDÁPIO */
+.cards_cardapio {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 40px auto;
+}
+
+.card_cardapio {
+    width: 300px;
+    height: 300px;
+    background: white;
+    border-radius: 20px;
+    border: var(--bege) solid 2px;
+    box-shadow: rgba(0,0,0,0.15) 0px 5px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.card_cardapio img {
+    width: 250px;
+    margin-bottom: 15px;
+}
+
+/* ========================= */
+/* 🔥 NOVO: CRUD (PRODUTOS) */
+/* ========================= */
+
+/* CONTAINER */
+.container{
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* TITULOS */
+h1, h2{
+    text-align: center;
+    color: var(--verde);
+    margin-bottom: 20px;
+}
+
+/* BOTÕES */
+.btn{
+    background-color: var(--verde);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: #1f3a2f;
+}
+
+/* TOPO LISTAGEM */
+.topo{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* BUSCA */
+.busca{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.busca input{
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* TABELA */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th{
+    background-color: var(--verde);
+    color: white;
+    padding: 12px;
+}
+
+td{
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* LINK EDITAR */
+a.editar{
+    color: var(--verde);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a.editar:hover{
+    text-decoration: underline;
+}
+
+/* FORMULÁRIOS */
+.form-card{
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    margin: auto;
+    box-shadow: rgba(0,0,0,0.15) 0px 5px 10px;
+}
+
+.form-card label{
+    font-weight: bold;
+    color: var(--verde);
+}
+
+.form-card input,
+.form-card select{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* MENU HAMBURGUER */
+.menu-toggle{
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+/* MENU LATERAL */
+.menu{
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100%;
+    background-color: var(--verde);
+    display: flex;
+    flex-direction: column;
+    padding-top: 80px;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+/* QUANDO ABRIR */
+.menu.ativo{
+    left: 0;
+}
+
+/* LINKS */
+.menu a{
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.menu a:hover{
+    background-color: #1f3a2f;
+}
+
+/* BOTÃO MENU */
+.menu-toggle{
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+/* HEADER AJUSTE */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* MENU DIREITA */
+.menu{
+    position: fixed;
+    top: 0;
+    right: -250px; /* começa escondido à direita */
+    width: 250px;
+    height: 100%;
+    background-color: var(--verde);
+    display: flex;
+    flex-direction: column;
+    padding-top: 80px;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+/* QUANDO ABRIR */
+.menu.ativo{
+    right: 0;
+}
+
+/* LINKS */
+.menu a{
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 18px;
+}
+
+.menu a:hover{
+    background-color: #1f3a2f;
+}
+
+.btn.excluir{
+    background-color: #c0392b;
+}
+
+.btn.excluir:hover{
+    background-color: #922b21;
+}
+
+.btn.voltar{
+    background: #ccc;
+    color: black;
+}
+
+/* ========================= */
+/* 🍽️ ESCOLHA DE CARDÁPIO */
+/* ========================= */
+
+.cards_pedido{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    min-height: 60vh;
+}
+
+/* CARD */
+.card_pedido{
+    width: 280px;
+    height: 280px;
+    background-color: white;
+    border-radius: 20px;
+    border: 2px solid var(--bege);
+    box-shadow: rgba(0,0,0,0.12) 0px 5px 15px;
+    transition: 0.3s;
+}
+
+/* LINK (ESSENCIAL PRA CENTRALIZAR) */
+.card_pedido a{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* IMAGEM */
+.card_pedido img{
+    width: 80px;
+    margin-bottom: 20px;
+}
+
+/* HOVER */
+.card_pedido:hover{
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: rgba(0,0,0,0.25) 0px 15px 25px;
+}
+
+/* TEXTO HOVER */
+.card_pedido a:hover{
+    color: var(--verde);
+}
+
+/* TITULO */
+.titulo{
+    text-align: center;
+    color: var(--verde);
+    margin-top: 40px;
+    font-size: 28px;
+}
+
+/* FUNDO */
+main{
+    background: linear-gradient(to bottom, #F5F3EF, #EAE7E2);
+}
+
+/* CARDÁPIO LISTA */
+
+.cards_cardapio{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card_cardapio{
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    border: 2px solid var(--bege);
+    box-shadow: rgba(0,0,0,0.1) 0px 5px 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card_cardapio:hover{
+    transform: translateY(-5px);
+    box-shadow: rgba(0,0,0,0.2) 0px 10px 20px;
+}
+
+.card_cardapio h3{
+    color: var(--verde);
+    margin-bottom: 10px;
+}
+
+.preco{
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* BOTÃO */
+
+.btn{
+    background-color: var(--verde);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: #1f3a2f;
+}
+
+/* ========================= */
+/* 🍽️ CARDÁPIO PADRÃO */
+/* ========================= */
+
+.cards_cardapio{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* CARD */
+.card_cardapio{
+    background-color: var(--branco);
+    border-radius: 20px;
+    padding: 25px;
+    border: 2px solid var(--bege);
+    box-shadow: rgba(0,0,0,0.15) 0px 5px 10px;
+    text-align: center;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* HOVER IGUAL AO RESTO */
+.card_cardapio:hover{
+    transform: translateY(-8px);
+    box-shadow: rgba(0,0,0,0.25) 0px 10px 20px;
+}
+
+/* NOME */
+.card_cardapio h3{
+    color: var(--verde);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* PREÇO */
+.preco{
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* BOTÃO PADRÃO */
+.card_cardapio .btn{
+    margin-top: auto;
+    width: 100%;
+}
+
+/* ========================= */
+/* 🛒 CARRINHO PADRÃO */
+/* ========================= */
+
+.carrinho{
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 350px;
+    height: 100%;
+    background: var(--branco);
+    box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+    padding: 25px;
+    transition: 0.3s;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ABRIR */
+.carrinho.ativo{
+    right: 0;
+}
+
+/* TÍTULO */
+.carrinho h2{
+    color: var(--verde);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* LISTA */
+#lista-carrinho{
+    flex: 1;
+    overflow-y: auto;
+}
+
+/* ITEM */
+.item-carrinho{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* TOTAL */
+#total{
+    font-weight: bold;
+    font-size: 18px;
+    margin: 15px 0;
+    text-align: center;
+}
+
+/* BOTÃO FINALIZAR */
+.carrinho .btn{
+    width: 100%;
+}
+
+/* ========================= */
+/* HEADER CARDÁPIO AJUSTE */
+/* ========================= */
+
+.header_cardapio{
+    width: 100%;
+    background-color: var(--branco);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    box-shadow: rgba(0,0,0,0.2) 0px 3px 8px;
+}
+
+.header_cardapio h2{
+    color: var(--verde);
+}
+
+/* BOTÃO VOLTAR */
+.header_cardapio a{
+    text-decoration: none;
+    font-size: 20px;
+    color: var(--verde);
+    font-weight: bold;
+}
+
+/* FUNDO ESCURO */
+.overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 999;
+}
+
+.overlay.ativo{
+    opacity: 1;
+    visibility: visible;
+}
+
+.remover{
+    background: none;
+    border: none;
+    color: red;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.remover:hover{
+    transform: scale(1.2);
+}
+
+/* ========================= */
+/* 🔐 LOGIN - RESTCONTROL */
+/* ========================= */
+
+.login-body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background: linear-gradient(to bottom, #F5F3EF, #EAE7E2);
+}
+
+/* CARD LOGIN */
+.login-form{
+    background: #FFFFFF;
+    padding:40px;
+    border-radius:15px;
+    width:320px;
+    border: 2px solid #D7CCC8;
+    box-shadow: rgba(0,0,0,0.15) 0px 5px 15px;
+}
+
+/* TITULO */
+.login-form h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#2E4E3F;
+}
+
+/* INPUTS */
+.login-form input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    transition:0.2s;
+}
+
+/* FOCUS */
+.login-form input:focus{
+    outline:none;
+    border:1px solid #2E4E3F;
+    box-shadow: 0 0 5px rgba(46,78,63,0.3);
+}
+
+/* BOTÕES */
+.login-form button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    margin-top:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+/* BOTÃO LOGIN */
+.login-btn{
+    background:#2E4E3F;
+    color:white;
+}
+
+.login-btn:hover{
+    background:#1f3a2f;
+}
+
+/* BOTÃO CADASTRAR */
+.cadastrar-btn{
+    background:#D7CCC8;
+    color:#2E4E3F;
+}
+
+.cadastrar-btn:hover{
+    background:#c5b9b4;
+}
+
+/* LOGO */
+.login-logo{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.login-logo img{
+    width:80px;
+}
+
+.pedido-card{
+    background: white;
+    border: 2px solid var(--bege);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: rgba(0,0,0,0.12) 0px 5px 10px;
+}
+
+.pedido-card h3{
+    color: var(--verde);
+    margin-bottom: 10px;
+}
+
+.pedido-card ul{
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+.pedido-card li{
+    margin-bottom: 6px;
+}
